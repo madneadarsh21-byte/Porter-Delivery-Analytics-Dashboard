@@ -95,7 +95,7 @@ This project presents an interactive **Microsoft Excel Dashboard** developed to 
 
 ## 👨‍💻 Author
 
-**Adarsh Madne**
+**Adrsh Madne**
 
 **LinkedIn:** *(https://www.linkedin.com/in/adrsh-madne-0b6a573a6?utm_source=share_via&utm_content=profile&utm_medium=member_android)*
 
